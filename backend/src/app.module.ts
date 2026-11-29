@@ -10,6 +10,7 @@ import { UsersModule } from './users/users.module';
 import { DeliveriesModule } from './deliveries/deliveries.module';
 import { OrdersModule } from './orders/orders.module';
 import { RedisModule } from './common/redis/redis.module';
+import { ChatModule } from './chat/chat.module';
 
 
 
@@ -22,6 +23,7 @@ import { RedisModule } from './common/redis/redis.module';
     DeliveriesModule,
     OrdersModule,
     RedisModule,
+    ChatModule,
   ],
   controllers: [AppController],
   providers: [AppService],

@@ -8,7 +8,8 @@ import { ApiProperty } from '@nestjs/swagger';
 
 export class SendMessageDto {
   @ApiProperty({
-    example: 'Hello, when will my water delivery arrive?',
+    description: 'Text message to send',
+    example: 'Hello Admin, I need help with my order.',
     maxLength: 2000,
   })
   @IsString()
